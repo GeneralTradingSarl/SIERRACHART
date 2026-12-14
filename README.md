@@ -8,13 +8,13 @@ The project provides high-performance C++ studies and managed chart configuratio
 
 ## Key Components
 
-### 1. Custom Studies ([ScCustom.cpp](file:///c:/Users/HP/Desktop/ALL/Sierra/ScCustom.cpp))
+### 1. Custom Studies ([ScCustom.cpp](ScCustom.cpp))
 A comprehensive library of technical indicators including:
 - **Delta Intensity**: High-fidelity volume delta analysis.
 - **Olympus Study**: A multi-indicator signal generator compatible with various trend-following strategies.
 - **Volatility Analysis**: Tools for measuring candle strength, body-to-wick ratios, and engulfing patterns.
 
-### 2. Automated Trading Robots ([ScRobots.cpp](file:///c:/Users/HP/Desktop/ALL/Sierra/ScRobots.cpp))
+### 2. Automated Trading Robots ([ScRobots.cpp](ScRobots.cpp))
 Robust trading logic for automated execution:
 - **GoldBug**: A sophisticated trading system with built-in risk management (max loss/profit targets), simulation mode, and support for multiple entry types (Imbalance, FVG, Engulfing).
 - **Order Management**: Streamlined order execution logic compatible with Sierra Chart's trading service.
